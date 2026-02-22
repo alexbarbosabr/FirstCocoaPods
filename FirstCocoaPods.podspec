@@ -8,7 +8,7 @@
 
 Pod::Spec.new do |s|
   s.name             = 'FirstCocoaPods'
-  s.version          = '0.0.1'
+  s.version          = '0.0.2'
   s.summary          = 'This is an example module named FirstCocoaPods.'
   s.swift_versions   = '5.5'
 
