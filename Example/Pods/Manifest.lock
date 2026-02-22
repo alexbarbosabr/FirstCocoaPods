@@ -1,0 +1,21 @@
+PODS:
+  - FirstCocoaPods (0.1.0)
+
+DEPENDENCIES:
+  - FirstCocoaPods (from `https://github.com/alexbarbosabr/FirstCocoaPods.git`)
+
+EXTERNAL SOURCES:
+  FirstCocoaPods:
+    :git: https://github.com/alexbarbosabr/FirstCocoaPods.git
+
+CHECKOUT OPTIONS:
+  FirstCocoaPods:
+    :commit: c1f018a34f0c025891938de4dd36724898d9e3f9
+    :git: https://github.com/alexbarbosabr/FirstCocoaPods.git
+
+SPEC CHECKSUMS:
+  FirstCocoaPods: 59a3a0e4c7dc2d58d4df00050a0e48e08006db94
+
+PODFILE CHECKSUM: bf80eb302fb40d8978b488a5076f4d9844434bda
+
+COCOAPODS: 1.11.3

@@ -1,0 +1,6 @@
+framework module FirstCocoaPods {
+  umbrella header "FirstCocoaPods-umbrella.h"
+
+  export *
+  module * { export * }
+}

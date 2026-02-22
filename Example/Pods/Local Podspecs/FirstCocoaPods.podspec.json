@@ -1,0 +1,22 @@
+{
+  "name": "FirstCocoaPods",
+  "version": "0.1.0",
+  "summary": "A short description of FirstCocoaPods.",
+  "description": "TODO: Add long description of the pod here.",
+  "homepage": "https://github.com/Alex Barbosa/FirstCocoaPods",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "Alex Barbosa": "alex.barbosa.br@gmail.com"
+  },
+  "source": {
+    "git": "https://github.com/Alex Barbosa/FirstCocoaPods.git",
+    "tag": "0.1.0"
+  },
+  "platforms": {
+    "ios": "10.0"
+  },
+  "source_files": "FirstCocoaPods/Classes/**/*"
+}
